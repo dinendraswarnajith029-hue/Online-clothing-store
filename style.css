@@ -1,0 +1,19 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+
+}
+
+.hero {
+  position: relative;
+  color: white;
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
+}
+
+.card img {
+  height: 300px;
+  object-fit: cover;
+}
+
+footer {
+  background-color: #111;
+}
